@@ -12,7 +12,7 @@
 
 ###
 
-<p data-importer="text" align="left"><a href="https://github.com/stervan-0/reportmd">reportmd</a><br><a href="https://github.com/oithxs/GXPass">GXPass</a></p>
+<p data-importer="text" align="left"><a href="https://github.com/stervan-0/reportmd">reportmd</a><br><a href="https://gxpass.h-x-s.dev/">GXPass</a>（<a href="https://github.com/oithxs/GXPass">GitHub</a>）</p>
 
 ###
 
